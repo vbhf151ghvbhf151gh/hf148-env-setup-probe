@@ -1,0 +1,9 @@
+{
+  "name": "hf148-env-setup-probe",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node -e \"console.log(process.env.HF148_PROBE || 1)\"",
+    "start": "node -e \"console.log(42)\""
+  }
+}
